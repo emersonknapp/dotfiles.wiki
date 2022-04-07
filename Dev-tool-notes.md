@@ -28,7 +28,7 @@ colcon test --pytest-args -s -k <REGEXP>
 
 ```
 fswatch -o ./ | xargs -n1 -I{} \
-  rsync -avz --exclude-from 'exclude-list.txt' ./* ddal2:~/arf/src/RoboMakerArfGitHubMonitorsInfrastructure/ --delete
+  rsync -avz --exclude-from 'exclude-list.txt' ./* remotehost:~/myworkspace/ --delete
 ```
 
 Exclude-list.txt
